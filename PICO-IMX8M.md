@@ -1,4 +1,4 @@
-## 1. Prepare toolchain for i.MX8
+## Prepare toolchain for i.MX8
 ### Download toolchain for ARM64:
 [gcc-linaro-6.4.1-2017.11-x86_64_aarch64-linux-gnu.tar.xz](https://releases.linaro.org/components/toolchain/binaries/6.4-2017.11/aarch64-linux-gnu/gcc-linaro-6.4.1-2017.11-x86_64_aarch64-linux-gnu.tar.xz)
 
@@ -11,11 +11,11 @@
 > export CROSS_COMPILE=/opt/gcc-linaro-6.4.1-2017.11-x86_64_aarch64-linux-gnu/bin/aarch64-linux-gnu- 
 
 
-## 2. Compile u-boot
+## Compile u-boot
 > make pico-8m_defconfig   
 > make -j4
 
-## 3. Generate bootloader binary and deploy
+## Generate bootloader binary and deploy
 For example, if the name of device tree of target platform is 'pico-8m' and we'd like to intstall it into /dev/sdX.
 > ./install_uboot_imx8mq.sh -b pico-8m -d /dev/sdX
 
