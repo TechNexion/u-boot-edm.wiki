@@ -1,3 +1,10 @@
+## Set up boot jumper for different boot modes
+### Boot from serial download
+![pico-imx8m-pi_serial_download.png](images/pico-imx8m-pi_serial_download.png)
+### Boot from eMMC of CPU module
+![pico-imx8m-pi_emmc.png](images/pico-imx8m-pi_emmc.png)
+### Boot from SD of CPU module
+
 ## Prepare toolchain for i.MX8
 ### Download toolchain for ARM64:
 [gcc-linaro-6.4.1-2017.11-x86_64_aarch64-linux-gnu.tar.xz](https://releases.linaro.org/components/toolchain/binaries/6.4-2017.11/aarch64-linux-gnu/gcc-linaro-6.4.1-2017.11-x86_64_aarch64-linux-gnu.tar.xz)
