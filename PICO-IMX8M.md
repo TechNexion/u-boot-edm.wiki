@@ -1,4 +1,4 @@
-## Set up boot jumper for different boot modes
+## Set up boot jumpers for different boot modes
 ### Boot from serial download
 ![pico-imx8m-pi_serial_download.png](images/pico-imx8m-pi_serial_download.png)
 ### Boot from eMMC of CPU module
