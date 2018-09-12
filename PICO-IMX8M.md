@@ -1,9 +1,10 @@
 ## Set up boot jumper for different boot modes
-### Boot from serial download
+Boot from serial download
 ![pico-imx8m-pi_serial_download.png](images/pico-imx8m-pi_serial_download.png)
-### Boot from eMMC of CPU module
+Boot from eMMC of CPU module
 ![pico-imx8m-pi_emmc.png](images/pico-imx8m-pi_emmc.png)
-### Boot from SD of CPU module
+Boot from SD of CPU module
+![pico-imx8m-pi_emmc.png](images/pico-imx8m-pi_sd.png)
 
 ## Prepare toolchain for i.MX8
 ### Download toolchain for ARM64:
