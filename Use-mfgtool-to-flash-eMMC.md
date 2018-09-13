@@ -51,3 +51,4 @@ Then, Set the boot jumpers to serial download mode.
 
 ![mfgtool_linux_op_1.png](images/mfgtool/mfgtool_linux_op_1.png)
 
+4. Wait about 15 sec, then you can use "lsblk" command to check if there is new block device shown.
