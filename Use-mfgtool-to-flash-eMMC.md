@@ -30,7 +30,7 @@ Then, press "Start" button to start to load mfgtool firmware, when it completes:
 Eventually, you will see a new removable storage device shown in the file manager.   
 ![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_op_4.png)
 
-There are serveral useful disk tools under MS windows:
+There are serveral useful flashing tools under MS windows:
 * [Win32diskimager](https://sourceforge.net/projects/win32diskimager/)
 * [Etcher](https://etcher.io/)
 
@@ -56,3 +56,4 @@ Then, Set the boot jumpers to serial download mode.
 ![mfgtool_linux_op_1.png](images/mfgtool/mfgtool_linux_op_1.png)
 
 4. Wait about 15 sec, then you can use "lsblk" command to check if there is new block device shown.
+Use "dd" command or [bmaptool](https://github.com/intel/bmap-tools)
