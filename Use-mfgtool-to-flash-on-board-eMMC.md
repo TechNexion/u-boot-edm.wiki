@@ -15,4 +15,4 @@ It makes the eMMC accessed by host PC to provide a easy way to flash u-boot, lin
 1. First attach a USB Type-C peripheral cable to the board, and the other end to the host PC. 
 Then, Set the boot jumpers to serial download mode.
 2. Extract the mfgtool.zip and execute MfgTool2.exe in the folder.
-
+![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_exe.png)
