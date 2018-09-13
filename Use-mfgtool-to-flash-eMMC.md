@@ -30,6 +30,10 @@ Then, press "Start" button to start to load mfgtool firmware, when it completes:
 Eventually, you will see a new removable storage device shown in the file manager.   
 ![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_op_4.png)
 
+There are serveral useful disk tools under MS windows:
+* [Win32diskimager](https://sourceforge.net/projects/win32diskimager/)
+* [Etcher](https://etcher.io/)
+
 ## Use mfgtool under Linux
 1. Set up environment to execute mfgtool
 Requirement:
