@@ -24,4 +24,4 @@ For example, if the name of device tree of target platform is 'pico-8m' and we'd
 The final bootloader "flash.bin" will be generated under "./imx-mkimage/iMX8M/".
 It includes SPL, U-Boot, dtb file, ARM trusted firmware(bl31.bin), DDR firmware, and HDMI firmware.
 
-## How to use i.mx mfgtool to use on-board emmc as usb mass storage on PC
+## How to use i.mx mfgtool to flash u-boot/kernel/yocto image into on-board eMMC:
