@@ -14,13 +14,18 @@ It makes the eMMC accessed by host PC to provide a easy way to flash u-boot, lin
 ## Use mfgtool under windows
 1. First attach a USB Type-C peripheral cable to the board, and the other end to the host PC. 
 Then, Set the boot jumpers to serial download mode.
-2. Extract the mfgtool.zip and execute MfgTool2.exe in the folder.
+
+2. Extract the mfgtool.zip and execute MfgTool2.exe in the folder.   
 ![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_exe.png)
-3. If the boardisn't detected it will show "No Device Connected":
+
+3. If the boardisn't detected it will show "No Device Connected":   
 ![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_op_1.png)
-If the board is detected it will show "HID-compliant device":
+
+If the board is detected it will show "HID-compliant device":   
 ![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_op_2.png)
-Then, press "Start" button to start to load mfgtool firmware, when it completes:
+
+Then, press "Start" button to start to load mfgtool firmware, when it completes:   
 ![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_op_3.png)
-Eventually, you will see a new removable storage device shown in the file manager.
+
+Eventually, you will see a new removable storage device shown in the file manager.   
 ![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_op_4.png)
