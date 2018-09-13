@@ -12,7 +12,7 @@ It makes the eMMC accessed by host PC to provide a easy way to flash u-boot, lin
 
 
 ## Use mfgtool under MS Windows
-1. First attach a USB Type-C peripheral cable to the board, and the other end to the host PC. 
+1. First, attach a USB Type-C peripheral cable to the board, and the other end to the host PC. 
 Then, Set the boot jumpers to serial download mode.
 
 2. Extract the mfgtool.zip and execute MfgTool2.exe in the folder.   
@@ -37,6 +37,16 @@ Requirement:
 - libusb-1.0-0
 
 Usage:
-`./linux-runvbs.sh <vbs file> to kick off mfgtool for specific platform.`   
+> ./linux-runvbs.sh <vbs file> to kick off mfgtool for specific platform.  
 or 
-`launch ./linux-cvbs.sh to covert all vbs to bash scripts.`   
+> launch ./linux-cvbs.sh to covert all vbs to bash scripts.  
+
+2. First, attach a USB Type-C peripheral cable to the board, and the other end to the host PC. 
+Then, Set the boot jumpers to serial download mode.
+
+3. Extract the mfgtool.zip and execute MfgTool in the folder "mfgtools"
+
+> chmod a+x mfgtoolcli   
+> sudo bash ./linux-runvbs.sh mfgtool2-pico_imx8-use_eMMC_as_usb_mass_storage.vbs   
+
+
