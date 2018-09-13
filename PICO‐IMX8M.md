@@ -17,19 +17,24 @@ Supported u-boot branch:
 > make pico-8m_defconfig   
 > make -j4
 
-## Compile linux kernel
-Supported u-boot branch:
-* [tn-imx_v2017.03_4.9.51_imx8m_ga-test](https://github.com/TechNexion/u-boot-edm/tree/tn-imx_v2017.03_4.9.51_imx8m_ga-test)
-* [tn-imx_v2017.03_4.9.88_2.0.0_ga-test](https://github.com/TechNexion/u-boot-edm/tree/tn-imx_v2017.03_4.9.88_2.0.0_ga-test)
-> make pico-8m_defconfig   
-> make -j4
-
 ## Generate bootloader binary and deploy
 For example, if the name of device tree of target platform is 'pico-8m' and we'd like to intstall it into /dev/sdX.
 > ./install_uboot_imx8mq.sh -b pico-8m -d /dev/sdX
 
 The final bootloader "flash.bin" will be generated under "./imx-mkimage/iMX8M/".
 It includes SPL, U-Boot, dtb file, ARM trusted firmware(bl31.bin), DDR firmware, and HDMI firmware.
+
+## Compile linux kernel
+Supported kernel branch:
+* [tn-imx_4.9.51_imx8m_ga-test](https://github.com/TechNexion/linux/tree/tn-imx_4.9.51_imx8m_ga-test)
+* [tn-imx_4.9.88_2.0.0_ga-test](https://github.com/TechNexion/linux/tree/tn-imx_4.9.88_2.0.0_ga-test)
+> make tn_imx8_defconfig    
+> make -j4
+
+It generates:
+* Image : linux kernel binary   
+* pico-8m.dtb : device tree file for HDMI output   
+* pico-8m-dcss-ili9881c.dtb  : device tree file for MIPI-DSI panel(ili9881) output   
 
 ## How to use i.mx mfgtool to flash u-boot/kernel/yocto image into on-board eMMC:
 [Use mfgtool to flash eMMC](Use-mfgtool-to-flash-eMMC)
