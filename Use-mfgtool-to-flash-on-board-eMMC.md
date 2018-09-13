@@ -11,7 +11,7 @@ It makes the eMMC accessed by host PC to provide a easy way to flash u-boot, lin
 ## Download mfgtool from TechNexon FTP
 
 
-## Use mfgtool under windows
+## Use mfgtool under MS Windows
 1. First attach a USB Type-C peripheral cable to the board, and the other end to the host PC. 
 Then, Set the boot jumpers to serial download mode.
 
@@ -29,3 +29,5 @@ Then, press "Start" button to start to load mfgtool firmware, when it completes:
 
 Eventually, you will see a new removable storage device shown in the file manager.   
 ![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_op_4.png)
+
+## Use mfgtool under Linux
