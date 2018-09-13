@@ -31,3 +31,12 @@ Eventually, you will see a new removable storage device shown in the file manage
 ![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_op_4.png)
 
 ## Use mfgtool under Linux
+1. Set up environment to execute mfgtool
+Requirement:
+- libusb-1.0-0-dev
+- libusb-1.0-0
+
+Usage:
+`./linux-runvbs.sh <vbs file> to kick off mfgtool for specific platform.`   
+or 
+`launch ./linux-cvbs.sh to covert all vbs to bash scripts.`   
