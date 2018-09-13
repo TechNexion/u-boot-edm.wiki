@@ -49,4 +49,5 @@ Then, Set the boot jumpers to serial download mode.
 > chmod a+x mfgtoolcli   
 > sudo bash ./linux-runvbs.sh mfgtool2-pico_imx8-use_eMMC_as_usb_mass_storage.vbs   
 
+![mfgtool_linux_op_1.png](images/mfgtool/mfgtool_linux_op_1.png)
 
