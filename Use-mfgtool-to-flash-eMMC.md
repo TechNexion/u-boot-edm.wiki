@@ -35,7 +35,7 @@ There are serveral useful flashing tools under MS windows:
 * [Etcher](https://etcher.io/)
 
 ## Use mfgtool under Linux
-1. Set up environment to execute mfgtool
+1. Install required packages for executing mfgtool
 Requirement:
 - libusb-1.0-0-dev
 - libusb-1.0-0
