@@ -8,7 +8,7 @@ It makes the eMMC accessed by host PC to provide a easy way to flash u-boot, lin
 ## Supported platform
 * [PICO-IMX8M](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICO-IMX8M)
 
-## Download mfgtool from TechNexon FTP
+## Download mfgtool from TechNexion FTP
 
 
 ## Use mfgtool under MS Windows
