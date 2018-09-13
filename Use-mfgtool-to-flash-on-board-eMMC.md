@@ -6,7 +6,7 @@ We customize the ramdisk of mfgtool firmware to mount on-boared eMMC as USB mass
 It makes the eMMC accessed by host PC to provide a easy way to flash u-boot, linux kernel or yocto/android/ubuntu release image.
 
 ## Supported platform
-* PICO-IMX8M
+* [PICO-IMX8M](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICO-IMX8M)
 
 ## Download mfgtool from TechNexon FTP
 
@@ -16,3 +16,11 @@ It makes the eMMC accessed by host PC to provide a easy way to flash u-boot, lin
 Then, Set the boot jumpers to serial download mode.
 2. Extract the mfgtool.zip and execute MfgTool2.exe in the folder.
 ![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_exe.png)
+3. If the boardisn't detected it will show "No Device Connected":
+![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_op_1.png)
+If the board is detected it will show "HID-compliant device":
+![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_op_2.png)
+Then, press "Start" button to start to load mfgtool firmware, when it completes:
+![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_op_3.png)
+Eventually, you will see a new removable storage device shown in the file manager.
+![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_op_4.png)
