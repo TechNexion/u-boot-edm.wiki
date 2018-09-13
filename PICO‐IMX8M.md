@@ -37,7 +37,7 @@ It generates:
 * pico-8m-dcss-ili9881c.dtb  : device tree file for MIPI-DSI panel(ili9881) output   
 
 The QCA wifi driver is an out-of-tree driver:
-Please refer to 
-* [tn-CNSS.LEA.NRT_3.0](https://github.com/TechNexion/qcacld-2.0/tree/tn-CNSS.LEA.NRT_3.0)
+For QCA9377-3, please use the driver below:
+* [TechNexion qcacld-2.0 tn-CNSS.LEA.NRT_3.0](https://github.com/TechNexion/qcacld-2.0/tree/tn-CNSS.LEA.NRT_3.0)
 ## How to use i.mx mfgtool to flash u-boot/kernel/yocto image into on-board eMMC:
 [Use mfgtool to flash eMMC](Use-mfgtool-to-flash-eMMC)
