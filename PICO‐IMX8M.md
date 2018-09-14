@@ -39,5 +39,10 @@ It generates:
 The QCA wifi driver is an out-of-tree driver:
 For QCA9377-3 SDIO interface, please use the driver below:   
 * [TechNexion qcacld-2.0 tn-CNSS.LEA.NRT_3.0](https://github.com/TechNexion/qcacld-2.0/tree/tn-CNSS.LEA.NRT_3.0)
+
+## Build Yocto for PICO-IMX8M
+* [Yocto 2.2 Morty](https://github.com/TechNexion/edm-yocto-bsp/tree/morty_4.9.y_GA)
+* [Yocto 2.4 Rocko](https://github.com/TechNexion/edm-yocto-bsp/tree/rocko_4.9.y_GA)
+
 ## How to use i.mx mfgtool to flash u-boot/kernel/yocto image into on-board eMMC:
 [Use mfgtool to flash eMMC](Use-mfgtool-to-flash-eMMC)
