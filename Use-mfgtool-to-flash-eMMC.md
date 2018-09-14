@@ -9,7 +9,7 @@ It makes the eMMC accessed by host PC to provide a easy way to flash u-boot, lin
 * [PICO-IMX8M](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICO-IMX8M)
 
 ## Download mfgtool from TechNexion FTP
-
+ftp://ftp.technexion.net/development_resources/development_tools/installer/
 
 ## Use mfgtool under MS Windows
 1. First, attach a USB Type-C peripheral cable to the board, and the other end to the host PC. 
