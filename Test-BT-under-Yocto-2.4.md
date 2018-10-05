@@ -26,3 +26,11 @@ Check if interface “hci” device node exist.
 >         HCI Version: 4.1 (0x7)  Revision: 0x0   
 >         LMP Version: 4.1 (0x7)  Subversion: 0x25a   
 >         Manufacturer: Qualcomm (29)   
+
+Bring hci interface up.
+> ~# hciconfig hci0 up
+
+Scan the bluetooth device.
+> ~# hcitool -i hci0 scan   
+> Scanning ...   
+>         20:74:CF:27:82:56       TREKZ Titanium by AfterShokz   
