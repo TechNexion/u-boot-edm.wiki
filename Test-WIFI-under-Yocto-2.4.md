@@ -1,6 +1,6 @@
 ### Test WIFI under Yocto 2.2/2.4:
 
-1. Check if the wifi module is loaded.
+Check if the wifi module is loaded.
 
 For QCA WLAN:
 
