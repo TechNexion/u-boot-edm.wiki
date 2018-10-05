@@ -21,12 +21,13 @@ Scan and list the wifi hotspots, then register the agent to handle user requests
 > Agent registered
 
 Connect to the hotspot and enter the passphrase.
-> connmanctl> connect wifi_4439c4970d84_544543484e4558494f4e_managed_psk
-> Agent RequestInput wifi_4439c4970d84_544543484e4558494f4e_managed_psk
->   Passphrase = [ Type=psk, Requirement=mandatory, Alternates=[ WPS ] ]
->   WPS = [ Type=wpspin, Requirement=alternate ]
-> Passphrase?
-> Connected wifi_4439c4970d84_544543484e4558494f4e_managed_psk
+> connmanctl> connect wifi_4439c4970d84_544543484e4558494f4e_managed_psk  
+
+> Agent RequestInput wifi_4439c4970d84_544543484e4558494f4e_managed_psk   
+>   Passphrase = [ Type=psk, Requirement=mandatory, Alternates=[ WPS ] ]   
+>   WPS = [ Type=wpspin, Requirement=alternate ]   
+> Passphrase?   
+> Connected wifi_4439c4970d84_544543484e4558494f4e_managed_psk   
 Quit the interactive mode of “connmanctl”.
 > connmanctl> quit
 Test if wifi actually works.
