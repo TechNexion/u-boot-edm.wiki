@@ -29,23 +29,23 @@ Connect to the hotspot and enter the passphrase.
 > Passphrase?   
 > Connected wifi_4439c4970d84_544543484e4558494f4e_managed_psk   
 Quit the interactive mode of “connmanctl”.
-> connmanctl> quit
+> connmanctl> quit   
 Test if wifi actually works.
-> ~# ping www.google.com
-> PING www.google.com (203.66.124.251): 56 data bytes
-> 64 bytes from 203.66.124.251: seq=0 ttl=59 time=4.905 ms
-> 64 bytes from 203.66.124.251: seq=1 ttl=59 time=12.278 ms
-> 64 bytes from 203.66.124.251: seq=2 ttl=59 time=4.307 ms
+> ~# ping www.google.com   
+> PING www.google.com (203.66.124.251): 56 data bytes   
+> 64 bytes from 203.66.124.251: seq=0 ttl=59 time=4.905 ms   
+> 64 bytes from 203.66.124.251: seq=1 ttl=59 time=12.278 ms  
+> 64 bytes from 203.66.124.251: seq=2 ttl=59 time=4.307 ms   
 
 For the next boot, connman will automatically connect to the hotspot you used before.
 
 Clean the stored settings of hotspot.
-> ~# rm /var/lib/connman/*/settings
+> ~# rm /var/lib/connman/*/settings   
 
 Switch on/off wifi.
-> ~# connmanctl disable wifi
-> Disabled wifi
-> ~# connmanctl enable wifi
-> Enabled wifi
+> ~# connmanctl disable wifi   
+> Disabled wifi   
+> ~# connmanctl enable wifi   
+> Enabled wifi   
 
 
