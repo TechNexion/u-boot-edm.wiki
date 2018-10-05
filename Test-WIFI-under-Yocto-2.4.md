@@ -28,7 +28,7 @@ Connect to the hotspot and enter the passphrase.
 >   WPS = [ Type=wpspin, Requirement=alternate ]   
 > Passphrase?   
 > Connected wifi_4439c4970d84_544543484e4558494f4e_managed_psk   
-Quit the interactive mode of “connmanctl”.
+Quit the interactive mode of “connmanctl”.   
 > connmanctl> quit   
 Test if wifi actually works.
 > ~# ping www.google.com   
