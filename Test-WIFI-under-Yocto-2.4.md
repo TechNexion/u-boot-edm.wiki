@@ -12,13 +12,13 @@ Run “connmanctl” in interactive mode.
 > ~# connmanctl
 
 Scan and list the wifi hotspots, then register the agent to handle user requests.
-> connmanctl> scan wifi
-> Scan completed for wifi
-> connmanctl> services
->     hotspot           wifi_4439c4970d84_544543484e4558494f4e_managed_psk
+> connmanctl> scan wifi   
+> Scan completed for wifi   
+> connmanctl> services   
+>     hotspot           wifi_4439c4970d84_544543484e4558494f4e_managed_psk   
 >    
-> connmanctl> agent on
-> Agent registered
+> connmanctl> agent on   
+> Agent registered  
 
 Connect to the hotspot and enter the passphrase.
 > connmanctl> connect wifi_4439c4970d84_544543484e4558494f4e_managed_psk  
