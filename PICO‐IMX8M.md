@@ -8,7 +8,7 @@
 ![pico-imx8m-pi_emmc.png](images/boot_mode/pico-imx8m-pi_sd.png)
 
 ## Prepare toolchain for i.MX8
-[Prepare toolchain for ARM64](Prepare-toolchain-for-ARM64)
+[Prepare toolchain for ARM64](https://www.technexion.com/support/knowledgebase/preparing-a-toolchain-for-building-arm-binaries-on-x86-hosts/)
 
 
 ## Compile u-boot
