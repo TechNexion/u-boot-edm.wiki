@@ -1,11 +1,5 @@
 ## Set up boot jumpers for different boot modes
-### PICO-IMX8M(SOM) with PICO-PI-IMX8M(Baseboard)
-### Boot from serial download
-![pico-imx8m-pi_serial_download.png](images/boot_mode/pico-imx8m-pi_serial_download.png)
-### Boot from eMMC of CPU module
-![pico-imx8m-pi_emmc.png](images/boot_mode/pico-imx8m-pi_emmc.png)
-### Boot from SD of CPU module
-![pico-imx8m-pi_emmc.png](images/boot_mode/pico-imx8m-pi_sd.png)
+[Boot jumpers settings](https://www.technexion.com/support/knowledgebase/preparing-a-toolchain-for-building-arm-binaries-on-x86-hosts/)
 
 ## Prepare toolchain for i.MX8
 [Prepare toolchain for ARM64](https://www.technexion.com/support/knowledgebase/preparing-a-toolchain-for-building-arm-binaries-on-x86-hosts/)
