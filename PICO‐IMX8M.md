@@ -1,5 +1,5 @@
 ## Set up boot jumpers for different boot modes
-[Boot jumpers settings](https://www.technexion.com/support/knowledgebase/preparing-a-toolchain-for-building-arm-binaries-on-x86-hosts/)
+[Boot jumpers settings](https://www.technexion.com/support/knowledgebase/boot-configuration-settings-for-pico-baseboards/)
 
 ## Prepare toolchain for i.MX8
 [Prepare toolchain for ARM64](https://www.technexion.com/support/knowledgebase/preparing-a-toolchain-for-building-arm-binaries-on-x86-hosts/)
