@@ -1,9 +1,9 @@
 ## Change default display to 5-inch MIPI-DSI panel (ILI9881 controller)
-### Methon 1. Change to load the DTB with enabled MIPI under u-boot prompt
+### Method 1. Change to load the DTB with enabled MIPI under u-boot prompt
 > setenv fdt_file pico-8m-dcss-ili9881c.dtb  
 > saveenv
 
-### Methon 2. Change to load the DTB with enabled MIPI via uENV.txt (Yocto 2.1 doesn't support)
+### Method 2. Change to load the DTB with enabled MIPI via uENV.txt (Yocto 2.1 doesn't support)
 Use mfgtool to mount eMMC as usb storage on host PC. Then open uEnv.txt file in first FAT partition.
 
 Assign 'mipi5' for 'display' parameter in uEnv.txt
