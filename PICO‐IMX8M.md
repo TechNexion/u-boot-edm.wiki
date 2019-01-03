@@ -28,12 +28,16 @@ Supported kernel branch:
 
 It generates:
 
-Kernel image: (under linux source directory: /arch/arm64/boot/)
+Kernel image:    
+(under linux source directory: /arch/arm64/boot/)   
 * Image : linux kernel binary 
 
-Device tree blobs: (under linux source directory: /arch/arm64/boot/dts/freescale/)
+Device tree blobs:    
+(under linux source directory: /arch/arm64/boot/dts/freescale/)   
 * pico-8m.dtb : device tree file for HDMI output   
 * pico-8m-dcss-ili9881c.dtb  : device tree file for MIPI-DSI panel(ili9881) output   
+
+Place Image and *.dtb in the first FAT partition of eMMC/SD.
 
 The QCA wifi driver is an out-of-tree driver:
 For QCA9377-3 SDIO interface, please use the driver below:   
