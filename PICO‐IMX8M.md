@@ -27,7 +27,11 @@ Supported kernel branch:
 > make -j4
 
 It generates:
-* Image : linux kernel binary   
+
+Kernel image: (under linux source directory: /arch/arm64/boot/)
+* Image : linux kernel binary 
+
+Device tree blobs: (under linux source directory: /arch/arm64/boot/dts/freescale/)
 * pico-8m.dtb : device tree file for HDMI output   
 * pico-8m-dcss-ili9881c.dtb  : device tree file for MIPI-DSI panel(ili9881) output   
 
