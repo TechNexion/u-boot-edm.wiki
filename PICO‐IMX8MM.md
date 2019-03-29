@@ -36,12 +36,12 @@ It generates:
 
 Kernel image:    
 (under linux source directory: /arch/arm64/boot/)   
-* Image : linux kernel binary 
+* `Image` : linux kernel binary 
 
 Device tree blobs:    
 (under linux source directory: /arch/arm64/boot/dts/freescale/)   
-* imx8mm-pico-pi.dtb : device tree file
-* imx8mm-pico-pi-ili9881c.dtb : device tree file for MIPI-DSI panel(ili9881) output   
+* `imx8mm-pico-pi.dtb` : device tree file
+* `imx8mm-pico-pi-ili9881c.dtb` : device tree file for MIPI-DSI panel(ili9881) output   
 
 Place Image and *.dtb in the first FAT partition of eMMC/SD.
 
