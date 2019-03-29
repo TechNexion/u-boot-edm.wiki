@@ -1,4 +1,4 @@
-## Test WIFI under Yocto 2.2/2.4:
+## Test WIFI under Yocto 2.2/2.4/2.5:
 
 ### WIFI connection
 Check if the wifi module is loaded.
