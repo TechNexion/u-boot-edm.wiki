@@ -13,14 +13,14 @@
 
 ## Compile u-boot
 Supported u-boot branch:
-* [tn-imx_v2017.03_4.9.51_imx8m_ga-test](https://github.com/TechNexion/u-boot-edm/tree/tn-imx_v2017.03_4.9.51_imx8m_ga-test)
-* [tn-imx_v2017.03_4.9.88_2.0.0_ga-test](https://github.com/TechNexion/u-boot-edm/tree/tn-imx_v2017.03_4.9.88_2.0.0_ga-test)
-> make pico-8m_defconfig   
+* [tn-imx_v2018.03_4.14.78_1.0.0_ga-wip](https://github.com/TechNexion/u-boot-edm/tree/tn-imx_v2018.03_4.14.78_1.0.0_ga-wip)
+
+> make pico-imx8mm_defconfig  
 > make -j4
 
 ## Generate bootloader binary and deploy
 For example, if the name of device tree of target platform is 'pico-8m' and we'd like to intstall it into /dev/sdX.
-> ./install_uboot_imx8mq.sh -b pico-8m -d /dev/sdX
+> ./install_uboot_imx8.sh -b imx8mm-pico-pi -d /dev/sdX
 
 The final bootloader "flash.bin" will be generated under "./imx-mkimage/iMX8M/".
 It includes SPL, U-Boot, dtb file, ARM trusted firmware(bl31.bin), DDR firmware, and HDMI firmware.
