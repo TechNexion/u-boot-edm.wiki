@@ -49,6 +49,7 @@ Device tree blobs:
 Place Image and *.dtb in the first FAT partition of eMMC/SD.
 
 The QCA wifi driver is an out-of-tree driver:
+
 For QCA9377-3 SDIO interface, please use the driver below:   
 * [TechNexion qcacld-2.0 tn-CNSS.LEA.NRT_3.0](https://github.com/TechNexion/qcacld-2.0/tree/tn-CNSS.LEA.NRT_3.0)
 
