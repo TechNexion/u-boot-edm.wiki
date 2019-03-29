@@ -14,7 +14,7 @@
 ## Compile u-boot
 Supported u-boot branch:
 * [tn-imx_v2018.03_4.14.78_1.0.0_ga-wip](https://github.com/TechNexion/u-boot-edm/tree/tn-imx_v2018.03_4.14.78_1.0.0_ga-wip)
-```
+```Bash
 make pico-imx8mm_defconfig  
 make -j4
 ```
