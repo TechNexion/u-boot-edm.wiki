@@ -56,7 +56,7 @@ For QCA9377-3 SDIO interface, please use the driver below:
 ## Build Yocto for PICO-IMX8MM
 * [Yocto 2.5 Sumo](https://github.com/TechNexion/edm-yocto-bsp/tree/sumo_4.14.y_GA)
 
-## Test interfaces in Yocto 2.5
+## Test functions in Yocto 2.5
 * [QCA9377 WIFI](Test-WIFI-under-Yocto-2.4)
 * [QCA9377 BT](Test-BT-under-Yocto-2.4)
 * [OV5645 MIPI-CSI2 camera](Test-OV5645-MIPI-CSI2-camera-for-i.mx8)   
