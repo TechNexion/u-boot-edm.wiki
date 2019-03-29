@@ -4,17 +4,17 @@
 Check if the wifi module is loaded.
 
 For QCA WLAN:
-```Bash
+```
 ~# lsmod    
 Module               Size  Used by   
 wlan                 4673536  0
 ```
 Run “connmanctl” in interactive mode.
-```Bash
+```
 ~# connmanctl
 ```
 Scan and list the wifi hotspots, then register the agent to handle user requests.
-```Bash
+```
 connmanctl> scan wifi   
 Scan completed for wifi   
 connmanctl> services   
@@ -35,7 +35,7 @@ Quit the interactive mode of “connmanctl”.
  connmanctl> quit
 ```   
 Test if wifi actually works.
-```Bash
+```
  ~# ping www.google.com   
  PING www.google.com (203.66.124.251): 56 data bytes   
  64 bytes from 203.66.124.251: seq=0 ttl=59 time=4.905 ms   
@@ -45,15 +45,15 @@ Test if wifi actually works.
 For the next boot, connman will automatically connect to the hotspot you used before.
 
 Clean the stored settings of hotspot.
-```Bash
+```
 ~# rm /var/lib/connman/*/settings   
 ```
 Switch off wifi.
-```Bash
+```
 ~# connmanctl disable wifi   
 ```
 Switch on wifi.
-```Bash
+```
 ~# connmanctl enable wifi   
 ```
 
