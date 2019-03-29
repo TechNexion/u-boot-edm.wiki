@@ -27,8 +27,8 @@ It includes SPL, U-Boot, dtb file, ARM trusted firmware(bl31.bin), DDR firmware,
 
 ## Compile linux kernel
 Supported kernel branch:
-* [tn-imx_4.9.51_imx8m_ga-test](https://github.com/TechNexion/linux/tree/tn-imx_4.9.51_imx8m_ga-test)
-* [tn-imx_4.9.88_2.0.0_ga-test](https://github.com/TechNexion/linux/tree/tn-imx_4.9.88_2.0.0_ga-test)
+* [tn-imx_4.14.78_1.0.0_ga-wip](https://github.com/TechNexion/linux/tree/tn-imx_4.14.78_1.0.0_ga-wip)
+
 > make tn_imx8_defconfig    
 > make -j4
 
@@ -40,8 +40,8 @@ Kernel image:
 
 Device tree blobs:    
 (under linux source directory: /arch/arm64/boot/dts/freescale/)   
-* pico-8m.dtb : device tree file for HDMI output   
-* pico-8m-dcss-ili9881c.dtb  : device tree file for MIPI-DSI panel(ili9881) output   
+* imx8mm-pico-pi.dtb : device tree file
+* imx8mm-pico-pi-ili9881c.dtb : device tree file for MIPI-DSI panel(ili9881) output   
 
 Place Image and *.dtb in the first FAT partition of eMMC/SD.
 
