@@ -53,7 +53,7 @@ The QCA wifi driver is an out-of-tree driver:
 For QCA9377-3 SDIO interface, please use the driver below:   
 * [TechNexion qcacld-2.0 tn-CNSS.LEA.NRT_3.0](https://github.com/TechNexion/qcacld-2.0/tree/tn-CNSS.LEA.NRT_3.0)
 
-## Build Yocto for PICO-IMX8M
+## Build Yocto for PICO-IMX8MM
 * [Yocto 2.5 Sumo](https://github.com/TechNexion/edm-yocto-bsp/tree/sumo_4.14.y_GA)
 
 ## Test interfaces in Yocto 2.5
