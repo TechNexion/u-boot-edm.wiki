@@ -7,12 +7,12 @@ This tool is able to be executed under windows and linux environment.
 * [PICO-IMX8MM](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICO-IMX8M-MINI)
 
 ## Download mfgtool "uuu" from TechNexion FTP
-xxx_mfgtool_xxx.zip   
+imx_mfgtool_uuu_xxx.zip   
 ftp://ftp.technexion.net/development_resources/development_tools/installer/
 
-## Use mfgtool under MS Windows
-1. First, attach a USB Type-C peripheral cable to the board, and the other end to the host PC. 
-Then, Set the boot jumpers to serial download mode.
+## Use mfgtool under Linux
+1. First, Set the boot jumpers to serial download mode.
+Then, attach a USB Type-C peripheral cable to the board, and the other end to the host PC. 
 
 2. Extract the mfgtool.zip and execute MfgTool2.exe in the folder.   
 ![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_exe.png)
@@ -33,7 +33,7 @@ There are several useful flashing tools under MS windows:
 * [Win32diskimager](https://sourceforge.net/projects/win32diskimager/)
 * [Etcher](https://etcher.io/)
 
-## Use mfgtool under Linux
+## Use mfgtool under MS Windows
 1. Install required packages for executing mfgtool
 Requirement:
 - libusb-1.0-0-dev
