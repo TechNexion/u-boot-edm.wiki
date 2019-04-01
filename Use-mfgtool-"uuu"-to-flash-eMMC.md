@@ -6,7 +6,7 @@ This tool is able to be executed under windows and linux environment.
 ## Supported platform
 * [PICO-IMX8MM](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICO-IMX8M-MINI)
 
-## Download mfgtool from TechNexion FTP
+## Download mfgtool "uuu" from TechNexion FTP
 xxx_mfgtool_xxx.zip   
 ftp://ftp.technexion.net/development_resources/development_tools/installer/
 
