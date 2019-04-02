@@ -65,5 +65,8 @@ For QCA9377-3 SDIO interface, please use the driver below:
 ## Use i.mx mfgtool "uuu" to flash yocto image into on-board eMMC:
 [Use mfgtool "uuu" to flash eMMC](Use-mfgtool-%22uuu%22-to-flash-eMMC)
 
+## Use u-boot UMS to update kernel and resize partition
+
+
 ## Change display settings
 [Change default display to 5-inch MIPI-DSI panel](imx8m-change-display-mipi-dsi)
