@@ -11,3 +11,12 @@ The `mmc number` should correspond to eMMC, it may vary by different platforms.
 ![ums_demo_02.png](images/ums/ums_demo_02.png)
 
 It's able to replace kernel image and dtb in the 1st FAT partition of eMMC.
+
+## Resize partition in eMMC
+1. Install partition tool - gparted
+> sudo apt-get install gparted
+
+2. Execute `gparted` to resize partition:
+> sudo gparted /dev/sdX
+
+![ums_demo_03.png](images/ums/ums_demo_03.png)
