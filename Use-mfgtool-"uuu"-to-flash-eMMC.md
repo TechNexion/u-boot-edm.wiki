@@ -13,15 +13,21 @@ For more information about how to use "uuu",
 please refer to `UUU.pdf` in the link above.
 
 ## Use "uuu" to flash Yocto release image under Linux
-1. First, Set the boot jumpers to serial download mode.
+1. Install required packages for executing mfgtool
+> sudo apt-get install libusb-1.0.0-dev libzip-dev libbz2-dev
+
+2. First, Set the boot jumpers to serial download mode.
 Then, attach a USB Type-C peripheral cable to the board, and the other end to the host PC. 
 
-2. Download Yocto release image from [TechNexion FTP](ftp://ftp.technexion.net/demo_software/).
+3. Download Yocto release image from [TechNexion FTP](ftp://ftp.technexion.net/demo_software/).
 
 3. Extract xxx_yocto_xxx.zip, and there are `bootloader binary` and `yocto image` inside.  
 ![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_exe.png)
 
-3. If the boardisn't detected it will show "No Device Connected":   
+4.  
+> 
+
+If the boardisn't detected it will show "No Device Connected":   
 ![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_op_1.png)
 
 If the board is detected it will show "HID-compliant device":   
