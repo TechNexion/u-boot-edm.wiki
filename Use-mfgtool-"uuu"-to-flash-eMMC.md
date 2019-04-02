@@ -37,7 +37,7 @@ Here,
 
 `fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2` is the sdcard image compressed with .bz2 format.
 
-6. Once the flash process completes. Set the boot jumpers to `Boot from eMMC`.
+6. Once the flash process completes. Set the boot jumpers to `Boot from eMMC` and reset the board to boot from eMMC.
 
 ## Use "uuu" to flash Yocto release image under MS Windows
 1. Install required packages for executing mfgtool
