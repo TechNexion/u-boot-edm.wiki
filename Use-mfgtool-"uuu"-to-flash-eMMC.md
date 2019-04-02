@@ -16,7 +16,7 @@ please refer to `UUU.pdf` in the link above.
 1. Install required packages for executing mfgtool
 > sudo apt-get install libusb-1.0.0-dev libzip-dev libbz2-dev
 
-2. First, Set the boot jumpers to serial download mode.
+2. First, Set the boot jumpers to `Boot from serial download`.
 Then, attach a USB Type-C peripheral cable to the board, and the other end to the host PC. 
 
 3. Download Yocto release image from [TechNexion FTP](ftp://ftp.technexion.net/demo_software/).
@@ -36,6 +36,8 @@ Here,
 `imx-boot-pico-imx8mm-sd.bin` is the bootloader.
 
 `fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2` is the sdcard image compressed with .bz2 format.
+
+6. Once the flash process completes. Set the boot jumpers to `Boot from eMMC`.
 
 ## Use mfgtool under MS Windows
 1. Install required packages for executing mfgtool
