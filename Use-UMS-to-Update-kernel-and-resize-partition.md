@@ -7,4 +7,7 @@ The `mmc number` should correspond to eMMC, it may vary by different platforms.
 
 ## Manipulate eMMC as USB mass storage on host PC
 > lsblk
+
 ![ums_demo_02.png](images/ums/ums_demo_02.png)
+
+It's able to replace kernel image and dtb in the 1st FAT partition of eMMC.
