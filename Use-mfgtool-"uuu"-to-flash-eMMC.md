@@ -21,7 +21,8 @@ Then, attach a USB Type-C peripheral cable to the board, and the other end to th
 
 3. Download Yocto release image from [TechNexion FTP](ftp://ftp.technexion.net/demo_software/).
 
-4. Extract xxx_yocto_xxx.zip, and there are `bootloader binary` and `yocto image` inside.  
+4. Extract xxx_yocto_xxx.zip, and there are `bootloader binary` and `yocto image` inside.
+
 ![uuu_linux_demo_01.png](images/uuu/uuu_linux_demo_01.png)
 
 5. Excute `uuu` to start flashing process. 
