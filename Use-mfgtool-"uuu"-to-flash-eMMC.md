@@ -13,7 +13,7 @@ For more information about how to use "uuu",
 please refer to `UUU.pdf` in the link above.
 
 ## Use "uuu" to flash Yocto release image under Linux
-1. Install required packages for executing mfgtool
+1. Install required packages for executing mfgtool `uuu`
 > sudo apt-get install libusb-1.0.0-dev libzip-dev libbz2-dev
 
 2. First, Set the boot jumpers to `Boot from serial download`.
