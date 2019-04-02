@@ -76,5 +76,5 @@ Here,
 ![uuu_troubleshooting_01.png](images/uuu/uuu_troubleshooting_01.png)
 
 2. If it stops in `fastboot` mode, it might need to install USB driver under MS windows.
-Please refer to `Use zadig to install winusb driver` in `UUU.pdf` in [MFGtool github](https://github.com/NXPmicro/mfgtools/releases)) 
+Please refer to `Use zadig to install winusb driver` chapter in `UUU.pdf` in [MFGtool github](https://github.com/NXPmicro/mfgtools/releases)) 
 ![uuu_troubleshooting_02.png](images/uuu/uuu_troubleshooting_02.png)
