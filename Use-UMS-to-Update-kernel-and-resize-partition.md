@@ -1,6 +1,10 @@
-## Enter to UMS (USB Mass Storage) in u-boot
+## Enter to UMS (USB Mass Storage) in u-boot on target board
 
 > ums 0 mmc 1
 
 The `mmc number` should correspond to eMMC, it may vary by different platforms.
 ![ums_demo_01.png](images/ums/ums_demo_01.png)
+
+## Manipulate eMMC as USB mass storage on host PC
+> lsblk
+![ums_demo_02.png](images/ums/ums_demo_02.png)
