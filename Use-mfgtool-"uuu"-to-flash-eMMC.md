@@ -70,3 +70,4 @@ Here,
 
 6. Once the flash process completes. Set the boot jumpers to `Boot from eMMC` and reset the board to boot from eMMC.
 
+## Troubleshooting:
