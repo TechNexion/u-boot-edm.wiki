@@ -3,6 +3,8 @@
 Here the mfgtool we use is mfgtools 3.0 - "uuu".
 This tool is able to be executed under windows and linux environment.
 
+(Note. `libusb-1.0.dll` is required for `uuu` to be excuted under MS windows. But it's absent in the link above.)
+
 ## Supported platform
 * [PICO-IMX8MM](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICO-IMX8M-MINI)
 
