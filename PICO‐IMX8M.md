@@ -54,7 +54,7 @@ For QCA9377-3 SDIO interface, please use the driver below:
 * [Yocto 2.4 Rocko](https://github.com/TechNexion/edm-yocto-bsp/tree/rocko_4.9.y_GA)
 
 ## Test interfaces in Yocto 2.2/2.4
-* [QCA9377 WIFI](Test-WIFI-under-Yocto-2.4)
+* [QCA9377 WIFI](Test-WIFI-under-Yocto)
 * [QCA9377 BT](Test-BT-under-Yocto-2.4)
 * [OV5645 MIPI-CSI2 camera](Test-OV5645-MIPI-CSI2-camera-for-i.mx8)   
 * [Video playback with HW decoder](Video-playback-with-HW-decoder-for-i.mx8)
