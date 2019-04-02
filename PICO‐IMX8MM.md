@@ -62,7 +62,7 @@ For QCA9377-3 SDIO interface, please use the driver below:
 * [OV5645 MIPI-CSI2 camera](Test-OV5645-MIPI-CSI2-camera-for-i.mx8)   
 * [Video playback with HW decoder](Video-playback-with-HW-decoder-for-i.mx8)
 
-## Use i.mx mfgtool "uuu" to flash u-boot/kernel/yocto image into on-board eMMC:
+## Use i.mx mfgtool "uuu" to flash yocto image into on-board eMMC:
 [Use mfgtool "uuu" to flash eMMC](Use-mfgtool-%22uuu%22-to-flash-eMMC)
 
 ## Change display settings
