@@ -24,27 +24,16 @@ Then, attach a USB Type-C peripheral cable to the board, and the other end to th
 4. Extract xxx_yocto_xxx.zip, and there are `bootloader binary` and `yocto image` inside.  
 ![uuu_linux_demo_01.png](images/uuu/uuu_linux_demo_01.png)
 
-5. Excute `uuu` to activate flashing process. 
+5. Excute `uuu` to start flashing process. 
 
 (You can choose to use the `uuu` inside the xxx_yocto_xxx.zip or the `uuu` downloaded from [MFGtool github](https://github.com/NXPmicro/mfgtools)) 
 > sudo ./uuu/linux64/uuu -b emmc_all imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*
 ![uuu_linux_demo_02.png](images/uuu/uuu_linux_demo_02.png)
 
-If the boardisn't detected it will show "No Device Connected":   
-![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_op_1.png)
+Here, 
+`imx-boot-pico-imx8mm-sd.bin` is the bootloader.
 
-If the board is detected it will show "HID-compliant device":   
-![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_op_2.png)
-
-Then, press "Start" button to start to load mfgtool firmware, when it completes:   
-![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_op_3.png)
-
-Eventually, you will see a new removable storage device shown in the file manager.   
-![mfgtool_win_exe.png](images/mfgtool/mfgtool_win_op_4.png)
-
-There are several useful flashing tools under MS windows:
-* [Win32diskimager](https://sourceforge.net/projects/win32diskimager/)
-* [Etcher](https://etcher.io/)
+`fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2` is the sdcard image compressed with .bz2 format.
 
 ## Use mfgtool under MS Windows
 1. Install required packages for executing mfgtool
