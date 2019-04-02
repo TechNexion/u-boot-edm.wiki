@@ -71,3 +71,10 @@ Here,
 6. Once the flash process completes. Set the boot jumpers to `Boot from eMMC` and reset the board to boot from eMMC.
 
 ## Troubleshooting:
+1. After starting `uuu`, the board should enter to `fastboot` mode and wait for request from host PC:
+
+![uuu_troubleshooting_01.png](images/uuu/uuu_troubleshooting_01.png)
+
+2. If it stops in `fastboot` mode, it might need to install USB driver under MS windows.
+Please refer to `Use zadig to install winusb driver` in `UUU.pdf` in [MFGtool github](https://github.com/NXPmicro/mfgtools/releases)) 
+![uuu_troubleshooting_02.png](images/uuu/uuu_troubleshooting_02.png)
