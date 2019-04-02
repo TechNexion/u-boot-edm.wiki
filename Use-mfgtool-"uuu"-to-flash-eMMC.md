@@ -39,7 +39,7 @@ Here,
 
 6. Once the flash process completes. Set the boot jumpers to `Boot from eMMC`.
 
-## Use mfgtool under MS Windows
+## Use "uuu" to flash Yocto release image under MS Windows
 1. Install required packages for executing mfgtool
 Requirement:
 - libusb-1.0-0-dev
