@@ -42,26 +42,31 @@ Here,
 6. Once the flash process completes. Set the boot jumpers to `Boot from eMMC` and reset the board to boot from eMMC.
 
 ## Use "uuu" to flash Yocto release image under MS Windows
-1. Install required packages for executing mfgtool
-Requirement:
-- libusb-1.0-0-dev
-- libusb-1.0-0
-
-Usage:
-> ./linux-runvbs.sh <vbs file> to kick off mfgtool for specific platform.  
-or 
-> launch ./linux-cvbs.sh to covert all vbs to bash scripts.  
+1. First, Set the boot jumpers to `Boot from serial download`.
+Then, attach a USB Type-C peripheral cable to the board, and the other end to the host PC. 
 
 2. First, attach a USB Type-C peripheral cable to the board, and the other end to the host PC. 
 Then, Set the boot jumpers to serial download mode.
 
-3. Extract the mfgtool.zip and execute MfgTool in the folder "mfgtools"
+3. Download Yocto release image from [TechNexion FTP](ftp://ftp.technexion.net/demo_software/).
 
-> chmod a+x mfgtoolcli   
-> sudo bash ./linux-runvbs.sh mfgtool2-pico_imx8-use_eMMC_as_usb_mass_storage.vbs   
+4. Excute `Windows Powershell` or `cmd` with administrator permission. 
 
-![mfgtool_linux_op_1.png](images/mfgtool/mfgtool_linux_op_1.png)
+5. Extract xxx_yocto_xxx.zip, and there are `bootloader binary` and `yocto image` inside.
+![uuu_windows_demo_01.png](images/uuu/uuu_windows_demo_01.png)
 
-4. Wait about 15 sec, then you can use "lsblk" command to check if there is new block device shown.
+6. Excute `uuu` to start flashing process. 
 
-Use "dd" command or [bmaptool](https://github.com/intel/bmap-tools) to flash image into eMMC.
+(You can choose to use the `uuu` inside the xxx_yocto_xxx.zip or the `uuu` downloaded from [MFGtool github](https://github.com/NXPmicro/mfgtools/releases)) 
+> sudo ./uuu/linux64/uuu -b emmc_all imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*
+
+![uuu_windows_demo_02.png](images/uuu/uuu_windows_demo_02.png)
+
+Here,
+
+`imx-boot-pico-imx8mm-sd.bin` is the bootloader.
+
+`fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2` is the sdcard image compressed with .bz2 format.
+
+6. Once the flash process completes. Set the boot jumpers to `Boot from eMMC` and reset the board to boot from eMMC.
+
