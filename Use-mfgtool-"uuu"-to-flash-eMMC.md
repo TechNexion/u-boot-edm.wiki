@@ -30,7 +30,8 @@ Then, attach a USB Type-C peripheral cable to the board, and the other end to th
 > sudo ./uuu/linux64/uuu -b emmc_all imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*
 ![uuu_linux_demo_02.png](images/uuu/uuu_linux_demo_02.png)
 
-Here, 
+Here,
+
 `imx-boot-pico-imx8mm-sd.bin` is the bootloader.
 
 `fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2` is the sdcard image compressed with .bz2 format.
