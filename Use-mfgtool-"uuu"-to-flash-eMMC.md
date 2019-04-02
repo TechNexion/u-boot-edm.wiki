@@ -11,7 +11,7 @@ https://github.com/NXPmicro/mfgtools/releases
 
 (Note. `libusb-1.0.dll` is required for `uuu` to be excuted under MS windows. But it's absent in the link above.)
 
-For more information about how to use "uuu", 
+For more information about how to use `uuu`, 
 please refer to `UUU.pdf` in the link above.
 
 ## Use "uuu" to flash Yocto release image under Linux
