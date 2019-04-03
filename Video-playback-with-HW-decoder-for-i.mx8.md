@@ -3,7 +3,7 @@
 ### Video and audio playback via gstreamer
 
 #### For i.mx8MQ:
-HEVC/H.264 movie playback:
+H.264/H.265(HEVC) movie playback:
 ```
 ~# gst-launch-1.0 playbin3 uri=file:/run/media/sda1/LG_Eye_of_Storm_4K_Demo.ts   
 
