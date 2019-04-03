@@ -1,4 +1,4 @@
-## Test WIFI under Yocto 2.2/2.4/2.5:
+## Test WIFI STA mode under Yocto 2.2/2.4/2.5:
 
 ### WIFI connection
 Check if the wifi module is loaded.
@@ -43,6 +43,32 @@ Test if wifi actually works.
  64 bytes from 203.66.124.251: seq=2 ttl=59 time=4.307 ms   
 ```
 For the next boot, connman will automatically connect to the hotspot you used before.
+
+## Test WIFI AP mode under Yocto 2.2/2.4/2.5:
+
+Connect ethernet cable and get IP from DHCP server.
+```
+~# udhcpc -i eth0
+udhcpc: started, v1.27.2
+udhcpc: sending discover
+udhcpc: sending select for 10.20.30.157
+udhcpc: lease of 10.20.30.157 obtained, lease time 1200
+/etc/udhcpc.d/50default: Adding DNS 10.20.30.240
+/etc/udhcpc.d/50default: Adding DNS 1.1.1.1
+/etc/udhcpc.d/50default: Adding DNS 168.95.192.1
+```
+Create hotspot with WPA + WPA2 passphrase.
+```
+~# connmanctl tether wifi on <ssid> <passphrase>
+```
+
+e.g.
+```
+~# connmanctl tether wifi on SAP 12345678
+```
+Use your cell phone to connect to hotspot `SAP` to get wifi connectivity.
+
+
 
 Clean the stored settings of hotspot.
 ```
