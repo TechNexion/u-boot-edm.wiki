@@ -69,4 +69,4 @@ For QCA9377-3 SDIO interface, please use the driver below:
 [Use UMS to Update kernel and resize partition](Use-uboot-ums)
 
 ## Change display settings
-[Change default display to 5-inch MIPI-DSI panel](imx8m-change-display-mipi-dsi)
+[Change default display to 5-inch MIPI-DSI panel for i.mx8mm](imx8mm-change-display-mipi-dsi)
