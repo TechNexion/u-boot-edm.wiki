@@ -53,7 +53,7 @@ Then, Set the boot jumpers to serial download mode.
 4. Excute `Windows Powershell` or `cmd` with administrator permission. 
 
 5. Extract xxx_yocto_xxx.zip, and there are `bootloader binary` and `yocto image` inside.
-![uuu_windows_demo_01.png](images/uuu/uuu_windows_demo_01.png)
+![uuu_windows_demo_03.png](images/uuu/uuu_windows_demo_03.png)
 
 6. Excute `uuu` to start flashing process. 
 
