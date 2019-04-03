@@ -31,6 +31,7 @@ Then, attach a USB Type-C peripheral cable to the board, and the other end to th
 (You can choose to use the `uuu` inside the xxx_yocto_xxx.zip or the `uuu` downloaded from [MFGtool github](https://github.com/NXPmicro/mfgtools/releases)) 
 > sudo ./uuu/linux64/uuu -b emmc_all imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*
 
+Wait few seconds to decompress, and it will start to flash to eMMC.
 ![uuu_linux_demo_02.png](images/uuu/uuu_linux_demo_02.png)
 
 Here,
@@ -60,6 +61,7 @@ Then, Set the boot jumpers to serial download mode.
 (You can choose to use the `uuu` inside the xxx_yocto_xxx.zip or the `uuu` downloaded from [MFGtool github](https://github.com/NXPmicro/mfgtools/releases)) 
 > .\uuu\windows64\uuu.exe -b emmc_all imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*
 
+Wait few seconds to decompress, and it will start to flash to eMMC.
 ![uuu_windows_demo_02.png](images/uuu/uuu_windows_demo_02.png)
 
 Here,
