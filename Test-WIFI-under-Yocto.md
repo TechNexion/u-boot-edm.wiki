@@ -57,4 +57,25 @@ Switch on wifi.
 ~# connmanctl enable wifi   
 ```
 
+### Troubleshooting
+1. Duplicated AP name shows when scanning wifi hotspots:
 
+e.g. 
+```
+connmanctl> services
+    TECHNEXION(5G)       wifi_001f7b311132_544543484e4558494f4e28354729_managed_psk
+    TECHNEXION(5G)       wifi_021f7bb51132_544543484e4558494f4e28354729_managed_psk
+```
+The string:
+
+wifi_`001f7b311132`_544543484e4558494f4e28354729_managed_psk
+
+The prefix `001f7b` is the MAC address specifically for TechNexion WIFI chip.
+
+wifi_`021f7bb51132`_544543484e4558494f4e28354729_managed_psk
+
+The prefix `021f7b` is the virtual MAC address generated for p2p interface.
+(Note: This virtual MAC address follows the [administered addresses](https://en.wikipedia.org/wiki/MAC_address) rule to be generated.)
+
+If you don't want `p2p` to show in hotspot scan:
+> iw dev p2p0 del
