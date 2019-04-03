@@ -66,7 +66,7 @@ For QCA9377-3 SDIO interface, please use the driver below:
 [Use mfgtool "uuu" to flash eMMC](Use-mfgtool-%22uuu%22-to-flash-eMMC)
 
 ## Use u-boot UMS to update kernel and resize partition
-[Use UMS to Update kernel and resize partition](Use-uboot-ums)
+[Use UMS to Update kernel and resize partition](Use-UMS-to-Update-kernel-and-resize-partition)
 
 ## Change display settings
 [Change default display to 5-inch MIPI-DSI panel for i.mx8mm](imx8mm-change-display-mipi-dsi)
