@@ -1,10 +1,15 @@
-## Test BT under Yocto 2.2/2.4:
+## Test BT under Yocto 2.2/2.4/2.5:
 Make sure bluetooth device for testing is able to be scanned.  
 Load bluetooth firmware into BT chip via UART and need to wait few secs to complete.  
 
 ### BT Scan
 For PICO-IMX8MQ:
 > :~# hciattach -t 30 /dev/ttymxc1 any 115200 flow &   
+> Setting TTY to N_HCI line discipline   
+> Device setup complete  
+
+For PICO-IMX8MM:
+> :~# hciattach -t 30 /dev/ttymxc0 any 115200 flow &   
 > Setting TTY to N_HCI line discipline   
 > Device setup complete  
 
