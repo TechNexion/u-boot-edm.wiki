@@ -1,5 +1,5 @@
 ## Set up boot jumpers for different boot modes
-### PICO-IMX8M(SOM) with PICO-PI-IMX8M(Baseboard)
+### PICO-IMX8MM(SOM) with PICO-PI-IMX8M(Baseboard)
 ### Boot from serial download
 ![pico-imx8m-pi_serial_download.png](images/boot_mode/pico-imx8m-pi_serial_download.png)
 ### Boot from eMMC of CPU module
