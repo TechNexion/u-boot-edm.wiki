@@ -70,15 +70,15 @@ Use your cell phone to connect to hotspot `SAP` to get wifi connectivity.
 
 
 
-Clean the stored settings of hotspot.
+#### Clean the stored settings of hotspot.
 ```
 ~# rm /var/lib/connman/*/settings   
 ```
-Switch off wifi.
+#### Switch off wifi.
 ```
 ~# connmanctl disable wifi   
 ```
-Switch on wifi.
+#### Switch on wifi.
 ```
 ~# connmanctl enable wifi   
 ```
