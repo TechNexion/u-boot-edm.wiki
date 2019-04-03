@@ -6,7 +6,7 @@
 By default, 5-inch MIPI-DSI panel(ILI9881) is portrait mode.
 
 ## Change MIPI-DSI panel to landscape mode in wayland:
-After booting into Yocto system, 
+After booting into Yocto system, add settings in weston.ini as below:
 > vi /etc/xdg/weston/weston.ini
 ```
 [output]
