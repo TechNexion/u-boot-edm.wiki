@@ -89,6 +89,11 @@ Here,
 
 ![uuu_troubleshooting_01.png](images/uuu/uuu_troubleshooting_01.png)
 
-2. If it stops in `fastboot` mode, it might need to install USB driver under MS windows.
+If it stops in `fastboot` mode, it might need to install USB driver under MS windows.
 Please refer to `Use zadig to install winusb driver` chapter in `UUU.pdf` in [MFGtool github](https://github.com/NXPmicro/mfgtools/releases)) 
 ![uuu_troubleshooting_02.png](images/uuu/uuu_troubleshooting_02.png)
+
+2. Enter shell mode is helpful to check `uuu` fails on what step.
+Add `-s` to enter shell mode. uuu.inputlog record all input commands
+you can use "uuu uuu.inputlog" next time to run all commands
+> .\uuu\windows64\uuu.exe -s -b emmc_all imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*
