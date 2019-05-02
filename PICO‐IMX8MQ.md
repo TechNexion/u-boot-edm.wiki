@@ -30,6 +30,7 @@ It includes SPL, U-Boot, dtb file, ARM trusted firmware(bl31.bin), DDR firmware,
 Supported kernel branch:
 * [tn-imx_4.9.51_imx8m_ga-test](https://github.com/TechNexion/linux/tree/tn-imx_4.9.51_imx8m_ga-test)
 * [tn-imx_4.9.88_2.0.0_ga-test](https://github.com/TechNexion/linux/tree/tn-imx_4.9.88_2.0.0_ga-test)
+* [tn-imx_v2018.03_4.14.98_2.0.0_ga-wip](https://github.com/TechNexion/u-boot-edm/tree/tn-imx_v2018.03_4.14.98_2.0.0_ga-wip)
 > make tn_imx8_defconfig    
 > make -j4
 
