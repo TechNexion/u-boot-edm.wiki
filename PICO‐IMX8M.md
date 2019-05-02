@@ -42,6 +42,7 @@ For QCA9377-3 SDIO interface, please use the driver below:
 
 ## How to use i.mx mfgtool to flash u-boot/kernel/yocto image into on-board eMMC:
 [Use mfgtool "uuu" to flash eMMC](Use-mfgtool-%22uuu%22-to-flash-eMMC)
+
 [Use mfgtool to flash eMMC(legacy way) ](Use-mfgtool-to-flash-eMMC)
 
 ## Change display settings
