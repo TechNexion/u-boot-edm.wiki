@@ -34,11 +34,11 @@ Then, attach a USB Type-C peripheral cable to the board, and the other end to th
 
 |Different instructions to flash image into eMMC|
 | :------------- |
-|**burn image(.bz2) into eMMC**|
+|**Burn image(.bz2) into eMMC**|
 | `sudo ./uuu/linux64/uuu -b emmc_img imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*`|
-|**burn image into eMMC**|
+|**Burn image into eMMC**|
 | `sudo ./uuu/linux64/uuu -b emmc_img imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard`|
-|**burns whole image(.bz2) to eMMC and boot loader to eMMC boot area**|
+|**Burn whole image(.bz2) to eMMC and boot loader to eMMC boot area**|
 | `sudo ./uuu/linux64/uuu -b emmc_all imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*`|
 
 ```
@@ -78,11 +78,11 @@ Then, Set the boot jumpers to serial download mode.
 
 |Different instructions to flash image into eMMC|
 | :------------- |
-|**burn image(.bz2) into eMMC**|
+|**Burn image(.bz2) into eMMC**|
 | `.\uuu\windows64\uuu.exe -b emmc_img imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2\*`|
-|**burn image into eMMC**|
+|**Burn image into eMMC**|
 | `.\uuu\windows64\uuu.exe -b emmc_img imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard`|
-|**burns whole image(.bz2) to eMMC and boot loader to eMMC boot area**|
+|**Burn whole image(.bz2) to eMMC and boot loader to eMMC boot area**|
 | `.\uuu\windows64\uuu.exe -b emmc_all imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2\*`|
 
 ```
