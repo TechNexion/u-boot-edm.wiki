@@ -4,6 +4,8 @@ Here the mfgtool we use is mfgtools 3.0 - "uuu".
 This tool is able to be executed under windows and linux environment.
 
 ## Supported platform
+* [PICO-IMX8MQ](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICO-IMX8M)
+
 * [PICO-IMX8MM](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICO-IMX8M-MINI)
 
 ## Download mfgtool "uuu" from NXP github:
