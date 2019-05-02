@@ -46,7 +46,7 @@ Then, attach a USB Type-C peripheral cable to the board, and the other end to th
 
 
 ```
-Note: This command would flash `fsl-image-qt5-validation-imx-pico-imx8mm.sdcard` to 
+Note: The parameter 'emmc_all' would flash `fsl-image-qt5-validation-imx-pico-imx8mm.sdcard` to 
 eMMC and flash `imx-boot-pico-imx8mm-sd.bin` to boot0 partition of eMMC, 
 then enable boot partition of eMMC.
 ```
