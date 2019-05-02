@@ -8,8 +8,9 @@ This tool is able to be executed under windows and linux environment.
 
 * [PICO-IMX8MM](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICO-IMX8M-MINI)
 
-## Download mfgtool "uuu" from NXP github:
-https://github.com/NXPmicro/mfgtools/releases
+## Mfgtools "uuu" on TechNexion github:
+https://github.com/TechNexion/imx-mfgtools-tn
+[prebuilt binary](ftp://ftp.technexion.net/development_resources/development_tools/installer/imx_mfgtools_uuu_for_imx8_20190502.zip)
 
 (Note. `libusb-1.0.dll` is required for `uuu` to be excuted under MS windows. But it's absent in the link above.)
 
@@ -30,7 +31,7 @@ Then, attach a USB Type-C peripheral cable to the board, and the other end to th
 
 5. Excute `uuu` to start flashing process. 
 
-(You can choose to use the `uuu` inside the xxx_yocto_xxx.zip or the `uuu` downloaded from [TechNexion FTP](ftp://ftp.technexion.net/development_resources/development_tools/installer/imx_mfgtools_uuu_for_imx8_20190502.zip)
+(You can choose to use the `uuu` inside the xxx_yocto_xxx.zip or the `uuu` downloaded from [TechNexion FTP](ftp://ftp.technexion.net/development_resources/development_tools/installer/imx_mfgtools_uuu_for_imx8_20190502.zip) )
 
 > sudo ./uuu/linux64/uuu -b emmc_all imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*
 
