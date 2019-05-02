@@ -34,13 +34,13 @@ Then, attach a USB Type-C peripheral cable to the board, and the other end to th
 
 (You can choose to use the `uuu` inside the xxx_yocto_xxx.zip or the `uuu` downloaded from [TechNexion FTP](ftp://ftp.technexion.net/development_resources/development_tools/installer/imx_mfgtools_uuu_for_imx8_20190502.zip) )
 
-|Flash image into eMMC|
+|Different instructions to flash image into eMMC|
 | :------------- |
-|only burn image(.bz2) into eMMC|
+|**burn image(.bz2) into eMMC**|
 | `sudo ./uuu/linux64/uuu -b emmc_img imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*`|
-|only burn image into eMMC|
+|**burn image into eMMC**|
 | `sudo ./uuu/linux64/uuu -b emmc_img imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard`|
-|burns whole image(.bz2) to eMMC and boot loader to eMMC boot area |
+|**burns whole image(.bz2) to eMMC and boot loader to eMMC boot area**|
 | `sudo ./uuu/linux64/uuu -b emmc_all imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*`|
 
 
