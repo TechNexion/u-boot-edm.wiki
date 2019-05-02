@@ -26,11 +26,6 @@
 | [tn-imx_4.9.88_2.0.0_ga-test](https://github.com/TechNexion/linux/tree/tn-imx_4.9.88_2.0.0_ga-test)| [here](pico_imx8mq_kernel_imx_4.9.88_2.0.0_ga)|
 | [tn-imx_4.14.98_2.0.0_ga-wip](https://github.com/TechNexion/linux/tree/tn-imx_4.14.98_2.0.0_ga-wip)| [here](pico_imx8mq_kernel_imx_4.14.98_2.0.0_ga)|
 
-
-
-
-Place Image and *.dtb in the first FAT partition of eMMC/SD.
-
 The QCA wifi driver is an out-of-tree driver:
 For QCA9377-3 SDIO interface, please use the driver below:   
 * [TechNexion qcacld-2.0 tn-CNSS.LEA.NRT_3.0](https://github.com/TechNexion/qcacld-2.0/tree/tn-CNSS.LEA.NRT_3.0)
