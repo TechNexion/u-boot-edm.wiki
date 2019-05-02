@@ -20,23 +20,15 @@
 
 
 ## Compile linux kernel
+
+| Supported kernel branch| Instructions| 
+| ------------- |:-------------:|
 Supported kernel branch:
+| [tn-imx_4.9.51_imx8m_ga-test](https://github.com/TechNexion/linux/tree/tn-imx_4.9.51_imx8m_ga-test)| [here](pico_imx8mq_tn_imx_4.9.88_2.0.0_ga test)|
 * [tn-imx_4.9.51_imx8m_ga-test](https://github.com/TechNexion/linux/tree/tn-imx_4.9.51_imx8m_ga-test)
 * [tn-imx_4.9.88_2.0.0_ga-test](https://github.com/TechNexion/linux/tree/tn-imx_4.9.88_2.0.0_ga-test)
 
-> make tn_imx8_defconfig    
-> make -j4
 
-It generates:
-
-Kernel image:    
-(under linux source directory: /arch/arm64/boot/)   
-* Image : linux kernel binary 
-
-Device tree blobs:    
-(under linux source directory: /arch/arm64/boot/dts/freescale/)   
-* pico-8m.dtb : device tree file for HDMI output   
-* pico-8m-dcss-ili9881c.dtb  : device tree file for MIPI-DSI panel(ili9881) output   
 
 Place Image and *.dtb in the first FAT partition of eMMC/SD.
 
