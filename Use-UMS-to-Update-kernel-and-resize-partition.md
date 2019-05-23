@@ -1,8 +1,14 @@
 ## Enter to UMS (USB Mass Storage) in u-boot on target board
 
-> ums 0 mmc 1
+> ums 0 mmc 0
 
 The `mmc number` should correspond to eMMC, it may vary by different platforms.
+`For PICO-IMX8M:`
+> ums 0 mmc 0
+
+`For PICO-IMX8MM`
+> ums 0 mmc 1
+
 ![ums_demo_01.png](images/ums/ums_demo_01.png)
 
 ## Manipulate eMMC as USB mass storage on host PC
