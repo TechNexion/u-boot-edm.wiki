@@ -3,6 +3,7 @@
 > ums 0 mmc 0
 
 The `mmc number` should correspond to eMMC, it may vary by different platforms.
+
 `For PICO-IMX8M:`
 > ums 0 mmc 0
 
