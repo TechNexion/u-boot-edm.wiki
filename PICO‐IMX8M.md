@@ -4,7 +4,7 @@
 ![pico-imx8m-pi_serial_download.png](images/boot_mode/pico-imx8m-pi_serial_download.png)
 ### Boot from eMMC of CPU module
 ![pico-imx8m-pi_emmc.png](images/boot_mode/pico-imx8m-pi_emmc.png)
-### Boot from SD of CPU module
+### Boot from SD of baseboard
 ![pico-imx8m-pi_emmc.png](images/boot_mode/pico-imx8m-pi_sd.png)
 ## Prepare toolchain for i.MX8
 
