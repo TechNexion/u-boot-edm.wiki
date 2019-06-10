@@ -14,4 +14,5 @@ name=DSI-1
 transform=90
 mode=1280x720@60
 ```
-Reboot system to apply the settings.
+Restart `weston` or reboot system to apply the settings.
+> systemctl restart weston
