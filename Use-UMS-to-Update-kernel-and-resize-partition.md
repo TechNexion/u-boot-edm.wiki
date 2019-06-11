@@ -7,7 +7,7 @@ The `mmc number` should correspond to eMMC, it may vary by different platforms.
 `For PICO-IMX8M:`
 > ums 0 mmc 0
 
-`For PICO-IMX8MM`
+`For PICO-IMX8MM/FLEX-IMX8MM`
 > ums 0 mmc 1
 
 ![ums_demo_01.png](images/ums/ums_demo_01.png)

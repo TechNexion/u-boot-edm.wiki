@@ -1,6 +1,11 @@
 ## Change default display to 5-inch MIPI-DSI panel (ILI9881 controller)
 ### Change to load the DTB with enabled MIPI under u-boot prompt
-> setenv fdt_file imx8mm-pico-pi-ili9881c.dtb  
+`For PICO-IMX8MM`
+> setenv fdt_file imx8mm-pico-pi-ili9881c.dtb
+> saveenv
+
+`For FLEX-IMX8MM`
+> setenv fdt_file imx8mm-flex-pi-ili9881c.dtb
 > saveenv
 
 ## Change MIPI-DSI panel to `landscape mode` in wayland:

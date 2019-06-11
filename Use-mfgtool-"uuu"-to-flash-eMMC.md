@@ -8,6 +8,8 @@ This tool is able to be executed under windows and linux environment.
 
 * [PICO-IMX8MM](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICO-IMX8M-MINI)
 
+* [FLEX-IMX8MM](https://www.technexion.com/products/system-on-modules/flex/flex-modules/detail/FLEX-IMX8M-MINI)
+
 ## Mfgtools "uuu" on TechNexion github:
 https://github.com/TechNexion/imx-mfgtools-tn
 
