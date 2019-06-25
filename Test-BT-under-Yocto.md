@@ -6,6 +6,8 @@ Load bluetooth firmware into BT chip via UART and need to wait few secs to compl
 For PICO-IMX8MQ:
 <pre>
 ~# hciattach -t 60 /dev/ttymxc1 qca 3000000 flow
+qca
+frame_hci_cmd_pkt: Sending EDL_PATCH_VER_REQ_CMD
     .
     .
     .
@@ -17,12 +19,19 @@ Device setup complete
 For PICO-IMX8MM:
 <pre>
 ~# hciattach -t 60 /dev/ttymxc0 qca 3000000 flow
+qca
+frame_hci_cmd_pkt: Sending EDL_PATCH_VER_REQ_CMD
     .
     .
     .
 HCI Reset is done
 Setting TTY to N_HCI line discipline
 Device setup complete
+</pre>
+
+Bring hci interface up.
+<pre>
+~# hciconfig hci0 up
 </pre>
 
 Check if interface “hci” device node exist.
@@ -44,11 +53,6 @@ hci0:   Type: Primary  Bus: UART
         HCI Version: 5.0 (0x9)  Revision: 0x0
         LMP Version: 5.0 (0x9)  Subversion: 0x25a
         Manufacturer: Qualcomm (29)
-</pre>
-
-Bring hci interface up.
-<pre>
-~# hciconfig hci0 up
 </pre>
 
 Scan the bluetooth device.
@@ -77,6 +81,11 @@ Setting TTY to N_HCI line discipline
 Device setup complete
 </pre>
 
+Bring hci interface up.
+<pre>
+~# hciconfig hci0 up
+</pre>
+
 Check if interface “hci” device node exist.
 <pre>
 ~# hciconfig -a
@@ -96,11 +105,6 @@ hci0:   Type: Primary  Bus: UART
         HCI Version: 4.1 (0x7)  Revision: 0x0
         LMP Version: 4.1 (0x7)  Subversion: 0x25a
         Manufacturer: Qualcomm (29)
-</pre>
-
-Bring hci interface up.
-<pre>
-~# hciconfig hci0 up
 </pre>
 
 Scan the bluetooth device.
