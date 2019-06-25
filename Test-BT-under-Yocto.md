@@ -29,11 +29,6 @@ Setting TTY to N_HCI line discipline
 Device setup complete
 </pre>
 
-Bring hci interface up.
-<pre>
-~# hciconfig hci0 up
-</pre>
-
 Check if interface “hci” device node exist.
 <pre>
 ~# hciconfig -a
@@ -55,12 +50,18 @@ hci0:   Type: Primary  Bus: UART
         Manufacturer: Qualcomm (29)
 </pre>
 
+Bring hci interface up.
+<pre>
+~# hciconfig hci0 up
+</pre>
+
 Scan the bluetooth device.
 <pre>
 ~# hcitool -i hci0 scan
 Scanning ...
         20:74:CF:27:82:56       TREKZ Titanium by AfterShokz
 </pre>
+
 
 ## Test BT under Yocto 2.2/2.4:
 Make sure bluetooth device for testing is able to be scanned.
@@ -79,11 +80,6 @@ For PICO-IMX8MM:
 ~# hciattach -t 30 /dev/ttymxc0 any 115200 flow
 Setting TTY to N_HCI line discipline
 Device setup complete
-</pre>
-
-Bring hci interface up.
-<pre>
-~# hciconfig hci0 up
 </pre>
 
 Check if interface “hci” device node exist.
@@ -105,6 +101,11 @@ hci0:   Type: Primary  Bus: UART
         HCI Version: 4.1 (0x7)  Revision: 0x0
         LMP Version: 4.1 (0x7)  Subversion: 0x25a
         Manufacturer: Qualcomm (29)
+</pre>
+
+Bring hci interface up.
+<pre>
+~# hciconfig hci0 up
 </pre>
 
 Scan the bluetooth device.
