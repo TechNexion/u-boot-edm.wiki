@@ -3,30 +3,28 @@ Make sure bluetooth device for testing is able to be scanned.
 Load bluetooth firmware into BT chip via UART and need to wait few secs to complete.
 
 ### BT Scan
-For PICO-IMX8MQ:
+Check daemon service:
 <pre>
-~# hciattach -t 60 /dev/ttymxc1 qca 3000000 flow
-qca
-frame_hci_cmd_pkt: Sending EDL_PATCH_VER_REQ_CMD
-    .
-    .
-    .
-HCI Reset is done
-Setting TTY to N_HCI line discipline
-Device setup complete
-</pre>
+~# systemctl status serial-qcabtfw@*
+● serial-qcabtfw@ttymxc0.service - QCA Bluetooth firmware service on ttymxc0
+   Loaded: loaded (/lib/systemd/system/serial-qcabtfw@.service; indirect; vendo>
+   Active: active (exited) since Tue 2019-07-02 05:30:49 UTC; 3h 33min ago
+  Process: 3167 ExecStart=/usr/bin/hciattach -t 30 /dev/ttymxc0 qca 3000000 flo>
+ Main PID: 3167 (code=exited, status=0/SUCCESS)
+    Tasks: 1 (limit: 1623)
+   CGroup: /system.slice/system-serial\x2dqcabtfw.slice/serial-qcabtfw@ttymxc0.>
+           mq3174 /usr/bin/hciattach -t 30 /dev/ttymxc0 qca 3000000 flow -
 
-For PICO-IMX8MM:
-<pre>
-~# hciattach -t 60 /dev/ttymxc0 qca 3000000 flow
-qca
-frame_hci_cmd_pkt: Sending EDL_PATCH_VER_REQ_CMD
-    .
-    .
-    .
-HCI Reset is done
-Setting TTY to N_HCI line discipline
-Device setup complete
+Jul 02 05:30:50 pico-imx8mm hciattach[3167]: get_vs_hci_event: Response type   >
+Jul 02 05:30:50 pico-imx8mm hciattach[3167]: read_vs_hci_event: Wait for HCI-Ve>
+Jul 02 05:30:50 pico-imx8mm hciattach[3167]: rome_set_baudrate_req: Received HC>
+Jul 02 05:30:50 pico-imx8mm hciattach[3167]: rome_set_baudrate_req
+Jul 02 05:30:50 pico-imx8mm hciattach[3167]: rome_hci_reset_req: HCI RESET
+Jul 02 05:30:50 pico-imx8mm hciattach[3167]: rome_hci_reset_req: HCI CMD: 0x1 0>
+Jul 02 05:30:50 pico-imx8mm hciattach[3167]: ## userial_vendor_set_baud: 14
+Jul 02 05:30:50 pico-imx8mm hciattach[3167]: HCI Reset is done
+Jul 02 05:30:50 pico-imx8mm hciattach[3167]: Setting TTY to N_HCI line discipli>
+Jul 02 05:30:50 pico-imx8mm hciattach[3167]: Device setup complete
 </pre>
 
 Check if interface “hci” device node exist.
