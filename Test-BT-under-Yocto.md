@@ -1,6 +1,5 @@
 ## Test BT under Yocto 2.5:
 Make sure bluetooth device for testing is able to be scanned.
-Load bluetooth firmware into BT chip via UART and need to wait few secs to complete.
 
 ### BT Scan
 Check daemon service:
