@@ -38,5 +38,6 @@ u-boot=> fatls mmc 1
     40023   imx8mm-pico-pi-ili9881c.dtb
     42403   imx8mm-pico-pi-voicehat.dtb
 
-u-boot=> set fdt_file imx8mm-pico-pi-ili9881c.dtb
+u-boot=> setenv fdt_file imx8mm-pico-pi-ili9881c.dtb
+u-boot=> saveenv
 ```
