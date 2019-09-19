@@ -79,3 +79,6 @@ For QCA9377-3 SDIO interface, please use the driver below:
 
 ## Change display settings
 [Change default display to 5-inch MIPI-DSI panel for i.mx8mm](imx8mm-change-display-mipi-dsi)
+
+## Test TechNexion VoiceHat
+[Test TechNexion VoiceHat](https://github.com/TechNexion/tfa98xx/wiki/TechNexion-VoiceHat)
