@@ -36,14 +36,7 @@ u-boot=> fatls mmc 1
     39470   imx8mm-pico-pi.dtb
     39546   imx8mm-pico-pi-m4.dtb
     40023   imx8mm-pico-pi-ili9881c.dtb
-    40065   imx8mm-pico-pi-g080uan01.dtb
-    40065   imx8mm-pico-pi-g101uan02.dtb
-    40736   imx8mm-pico-pi-sn65dsi84-hj070na.dtb
-    40740   imx8mm-pico-pi-sn65dsi84-m101nwwb.dtb
     42403   imx8mm-pico-pi-voicehat.dtb
-     6320   hello_world.bin
-    16888   rpmsg_lite_pingpong_rtos_linux_remote.bin
-    16520   rpmsg_lite_str_echo_rtos_imxcm4.bin
 
 u-boot=> set fdt_file imx8mm-pico-pi-ili9881c.dtb
 ```
