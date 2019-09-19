@@ -1,3 +1,5 @@
+## Product information
+[PICO-IMX8M](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICO-IMX8M)
 ## Set up boot jumpers for different boot modes
 ### PICO-IMX8M(SOM) with PICO-PI-IMX8M(Baseboard)
 ### Boot from serial download
