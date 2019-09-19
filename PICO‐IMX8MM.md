@@ -16,43 +16,14 @@
 
 
 ## Compile u-boot
-Supported u-boot branch:
-* [tn-imx_v2018.03_4.14.78_1.0.0_ga-wip](https://github.com/TechNexion/u-boot-edm/tree/tn-imx_v2018.03_4.14.78_1.0.0_ga-wip)
-```Bash
-make pico-imx8mm_defconfig  
-make -j4
-```
-## Generate bootloader binary and deploy
-For example, if the name of device tree of target platform is 'pico-8m' and we'd like to intstall it into /dev/sdX.
-```
-./install_uboot_imx8.sh -b imx8mm-pico-pi -d /dev/sdX
-```
-The final bootloader "flash.bin" will be generated under "./imx-mkimage/iMX8M/".
-It includes SPL, U-Boot, dtb file, ARM trusted firmware(bl31.bin), DDR firmware, and HDMI firmware.
+| Supported u-boot branch| Instructions| 
+| ------------- |:-------------:|
+| [tn-imx_v2018.03_4.14.98_2.0.0_ga-wip](https://github.com/TechNexion/u-boot-edm/tree/tn-imx_v2018.03_4.14.98_2.0.0_ga-wip)| [here](imx8mm_uboot_v2018.03_4.14.98_2.0.0_ga)| 
 
 ## Compile linux kernel
-Supported kernel branch:
-* [tn-imx_4.14.78_1.0.0_ga-wip](https://github.com/TechNexion/linux/tree/tn-imx_4.14.78_1.0.0_ga-wip)
-
-```
-make tn_imx8_defconfig    
-make -j4
-```
-
-It generates:
-
-Kernel image:    
-(under linux source directory: /arch/arm64/boot/)   
-* `Image` : linux kernel binary 
-
-Device tree blobs:    
-(under linux source directory: /arch/arm64/boot/dts/freescale/)   
-* `imx8mm-pico-pi.dtb` : device tree file
-* `imx8mm-pico-pi-ili9881c.dtb` : device tree file for MIPI-DSI panel(ili9881) output   
-* `imx8mm-pico-pi-m4.dtb` : device tree file with enabled cortex-m4
-* `imx8mm-pico-pi-voicehat.dtb` : device tree file with voicehat support
-
-Place Image and *.dtb in the first FAT partition of eMMC/SD.
+| Supported kernel branch| Instructions| 
+| ------------- |:-------------:|
+| [tn-imx_4.14.98_2.0.0_ga-wip](https://github.com/TechNexion/linux/tree/tn-imx_4.14.98_2.0.0_ga-wip)| [here](imx8mm_kernel_imx_4.14.98_2.0.0_ga)|
 
 The QCA wifi driver is an out-of-tree driver:
 
