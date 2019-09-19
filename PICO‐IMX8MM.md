@@ -72,5 +72,8 @@ For QCA9377-3 SDIO interface, please use the driver below:
 ## Use u-boot UMS to update kernel and resize partition
 [Use UMS to Update kernel and resize partition](Use-UMS-to-Update-kernel-and-resize-partition)
 
+## Run FreeRTOS on Cortex-M4
+[Run FreeRTOS on Cortex-M4](https://github.com/TechNexion/freertos-tn/blob/freertos_2.5.x_imx8/README.md)
+
 ## Change display settings
 [Change default display to 5-inch MIPI-DSI panel for i.mx8mm](imx8mm-change-display-mipi-dsi)
