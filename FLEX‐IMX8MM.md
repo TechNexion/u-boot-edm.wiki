@@ -25,27 +25,6 @@
 | ------------- |:-------------:|
 | [tn-imx_4.14.98_2.0.0_ga-wip](https://github.com/TechNexion/linux/tree/tn-imx_4.14.98_2.0.0_ga-wip)| [here](imx8mm_kernel_imx_4.14.98_2.0.0_ga)|
 
-```
-make tn_imx8_defconfig
-make -j4
-```
-
-It generates:
-
-Kernel image:
-(under linux source directory: /arch/arm64/boot/)
-* `Image` : linux kernel binary
-
-Device tree blobs:
-(under linux source directory: /arch/arm64/boot/dts/freescale/)
-* `imx8mm-flex-pi.dtb` : device tree file
-* `imx8mm-flex-pi-m4.dtb` : device tree file for cortex-m4
-* `imx8mm-flex-pi-ili9881c.dtb` : device tree file for MIPI-DSI panel(ili9881) output
-* `imx8mm-flex-pi-ili9881c-m4.dtb` : device tree file for MIPI-DSI panel(ili9881) output and cortex-m4
-* `imx8mm-flex-pi-voicehat.dtb` : device tree file for Voice HAT
-
-Place Image and *.dtb in the first FAT partition of eMMC/SD.
-
 ## The QCA wifi driver is an out-of-tree driver:
 
 For QCA9377-3 SDIO interface, please use the driver below:
