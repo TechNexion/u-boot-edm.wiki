@@ -16,3 +16,15 @@ Device tree blobs:
 * `imx8mq-pico-pi-voicehat.dtb` : device tree file with voicehat support
 
 Place Image and *.dtb in the first FAT partition of eMMC/SD.
+
+## Specify DTB to be loaded in kernel:
+
+In u-boot prompt:
+```
+u-boot=> fatls mmc 0
+ 18104832   Image
+    42315   imx8mq-pico-pi.dtb
+    45821   imx8mq-pico-pi-voicehat.dtb
+u-boot=> setenv fdt_file imx8mq-pico-pi.dtb
+u-boot=> saveenv
+```
