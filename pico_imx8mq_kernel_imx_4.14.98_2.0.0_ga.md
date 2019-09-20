@@ -25,6 +25,7 @@ u-boot=> fatls mmc 0
  18104832   Image
     42315   imx8mq-pico-pi.dtb
     45821   imx8mq-pico-pi-voicehat.dtb
+
 u-boot=> setenv fdt_file imx8mq-pico-pi.dtb
 u-boot=> saveenv
 ```
