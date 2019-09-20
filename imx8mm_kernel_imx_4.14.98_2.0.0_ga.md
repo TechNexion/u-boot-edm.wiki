@@ -31,13 +31,10 @@ Device tree blobs:
 
 In u-boot prompt:
 ```
-u-boot=> fatls mmc 1
- 18106880   Image
-    39470   imx8mm-pico-pi.dtb
-    39546   imx8mm-pico-pi-m4.dtb
-    40023   imx8mm-pico-pi-ili9881c.dtb
-    42403   imx8mm-pico-pi-voicehat.dtb
-
-u-boot=> setenv fdt_file imx8mm-pico-pi-ili9881c.dtb
+u-boot=> fatls mmc 0
+ 18104832   Image
+    42315   imx8mq-pico-pi.dtb
+    45821   imx8mq-pico-pi-voicehat.dtb
+u-boot=> setenv fdt_file imx8mq-pico-pi.dtb
 u-boot=> saveenv
 ```
