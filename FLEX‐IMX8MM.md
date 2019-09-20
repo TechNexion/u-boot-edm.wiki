@@ -33,12 +33,6 @@ For QCA9377-3 SDIO interface, please use the driver below:
 ## Build Yocto for FLEX-IMX8MM
 * [Yocto 2.5 Sumo](https://github.com/TechNexion/edm-yocto-bsp/tree/sumo_4.14.y_GA)
 
-## Test functions in Yocto 2.5
-* [QCA9377 WIFI](Test-WIFI-under-Yocto)
-* [QCA9377 BT](Test-BT-under-Yocto)
-* [OV5645 MIPI-CSI2 camera](Test-OV5645-MIPI-CSI2-camera-for-i.mx8)
-* [Video playback with HW decoder](Video-playback-with-HW-decoder-for-i.mx8)
-
 ## Use i.mx mfgtool "uuu" to flash yocto image into on-board eMMC:
 [Use mfgtool "uuu" to flash eMMC](Use-mfgtool-%22uuu%22-to-flash-eMMC)
 
@@ -51,5 +45,9 @@ For QCA9377-3 SDIO interface, please use the driver below:
 ## Change display settings
 [Change default display to 5-inch MIPI-DSI panel for i.mx8mm](imx8mm-change-display-mipi-dsi)
 
-## Test TechNexion VoiceHat
-[Test TechNexion VoiceHat](https://github.com/TechNexion/tfa98xx/wiki)
+## Test functions in Yocto 2.5
+* [QCA9377 WIFI](Test-WIFI-under-Yocto)
+* [QCA9377 BT](Test-BT-under-Yocto)
+* [OV5645 MIPI-CSI2 camera](Test-OV5645-MIPI-CSI2-camera-for-i.mx8)   
+* [Video playback with HW decoder](Video-playback-with-HW-decoder-for-i.mx8)
+* [TechNexion VoiceHat](https://github.com/TechNexion/tfa98xx/wiki)
