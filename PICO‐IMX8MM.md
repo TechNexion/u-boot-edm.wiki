@@ -50,4 +50,4 @@ For QCA9377-3 SDIO interface, please use the driver below:
 * [QCA9377 BT](Test-BT-under-Yocto)
 * [OV5645 MIPI-CSI2 camera](Test-OV5645-MIPI-CSI2-camera-for-i.mx8)   
 * [Video playback with HW decoder](Video-playback-with-HW-decoder-for-i.mx8)
-* [Test TechNexion VoiceHat](https://github.com/TechNexion/tfa98xx/wiki)
+* [TechNexion VoiceHat](https://github.com/TechNexion/tfa98xx/wiki)
