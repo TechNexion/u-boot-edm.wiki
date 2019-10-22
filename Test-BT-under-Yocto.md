@@ -47,11 +47,6 @@ hci0:   Type: Primary  Bus: UART
         Manufacturer: Qualcomm (29)
 </pre>
 
-Bring hci interface up.
-<pre>
-~# hciconfig hci0 up
-</pre>
-
 Scan the bluetooth device.
 <pre>
 ~# hcitool -i hci0 scan
